@@ -5,9 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=fahadtahir111" alt="fahadtahir111" /></a> </p>
 
-- 🌱 I’m currently learning **Mern**
-
-- 👨‍💻 All of my projects are available at [https://l.instagram.com/?u=https%3A%2F%2Ffahadtahir111.github.io%2Fportfolio-fahadtahir11.github.io%2F%3Ffbclid%3DPAZXh0bgNhZW0CMTEAAaeK6KFg9zVodbQFlX_rGLxWwwz4AqQ44JHFprVL8EaZYUBsPLYzN8wnj8CCSA_aem_to8Rt0rTPqGkixjS38fgeg&e=AT3G4B7aSu1Bv9-1MJTub872zD1v6tT66-NP026batWJCt-O8JezJAvGGZg3bYEhUK3kt_9Pzdf7eP8jxreAIkne4sMFfBmxCUp2VXni5w](https://l.instagram.com/?u=https%3A%2F%2Ffahadtahir111.github.io%2Fportfolio-fahadtahir11.github.io%2F%3Ffbclid%3DPAZXh0bgNhZW0CMTEAAaeK6KFg9zVodbQFlX_rGLxWwwz4AqQ44JHFprVL8EaZYUBsPLYzN8wnj8CCSA_aem_to8Rt0rTPqGkixjS38fgeg&e=AT3G4B7aSu1Bv9-1MJTub872zD1v6tT66-NP026batWJCt-O8JezJAvGGZg3bYEhUK3kt_9Pzdf7eP8jxreAIkne4sMFfBmxCUp2VXni5w)
 
 - 💬 Ask me about **react, lua , next.js, mongodb**
 
